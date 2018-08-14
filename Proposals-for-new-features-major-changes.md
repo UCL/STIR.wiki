@@ -82,6 +82,9 @@ the first ring). STIR's `DiscretisedDensity` will then have adequate
 information to store the image in DICOM's patient-based coordinate
 system.
 
+## Backwards compatibility
+Since STIR's internal origin has changed, all saved images after this change would have different offset. It theory, the image content should be voxel-wise-identical.
+
 ## More detailed plan of changes
 - `ProjDataInfo.h`
     - Private
@@ -139,3 +142,4 @@ system.
 - Symmetries
   - TODO
 - `zoom.cxx` Zooms around image origin, will have to be changed.
+
