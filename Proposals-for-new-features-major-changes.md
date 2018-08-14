@@ -1,6 +1,10 @@
 This page provides links to our current proposals for new features or major changes of STIR such that they can be discussed by the community. Not all features are listed here. Check also our issues and projects pages.
 
 # Vendor-based coordinate system
+> Ashley Gillman, Richard Brown, David Atkinson, Ben Thomas, Johannes Mayer, Evgueni Ovtchinni, Casper da Costa-Luis, Kris Thielemans
+
+_Please add any comments or questions to https://github.com/UCL/STIR/issues/223 rather than editing directly here._
+
 Please see https://github.com/CCPPETMR/SIRF/wiki/Proposals-for-new-features#coordinate-systems for a brief introduction to coordinate systems.
 
 ## Purpose
