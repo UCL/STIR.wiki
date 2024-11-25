@@ -2,7 +2,7 @@ Since STIR 3.0, we use [SWIG](http://www.swig.org) to provide an
 interface to the underlying C++ library. This currently works best with
 Python, with work-in-progress for MATLAB (see also [Installing the
 MATLAB interface to
-STIR](Installing_the_MATLAB_interface_to_STIR "wikilink")).
+STIR](Installing_the_MATLAB_interface_to_STIR)).
 
 Unfortunately there isn’t yet much documentation on what is available in
 the Python (or MATLAB) interface. You can use native help to find out

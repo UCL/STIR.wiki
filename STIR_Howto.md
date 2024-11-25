@@ -3,13 +3,13 @@
 This page refers to a number for smaller projects on how you can achieve
 things with STIR. Please also refer to the [STIR
 documentation](http://stir.sourceforge.net/documentation) and the [STIR
-FAQ](STIR_FAQ "wikilink").
+FAQ](STIR_FAQ).
 
 # Using STIR executables
 
 1.  STIR only simulations: see the samples/PET_simulation directory in
     your downloaded files
-2.  [Combining XCAT, ASIM and STIR](STIR-ASIM_Howto "wikilink")
+2.  [Combining XCAT, ASIM and STIR](STIR-ASIM_Howto)
 3.  Running SimSET and STIR: see the SimSET directory in your downloaded
     files
 

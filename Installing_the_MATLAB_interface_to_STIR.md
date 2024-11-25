@@ -4,6 +4,5 @@ will need STIR 3.1 or later for this to work (at present, use the
 
 # Introduction
 
-You will need to use the instructions at [Installing STIR with
-CMake](Installing_STIR_with_CMake "wikilink"). Here we will give more
+You will need to use the instructions at [Installing STIR with CMake](Installing_STIR_with_CMake). Here we will give more
 specific information.

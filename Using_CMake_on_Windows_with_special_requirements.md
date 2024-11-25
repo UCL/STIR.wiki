@@ -1,7 +1,7 @@
 This page provides instructions for building *STIR* with *CMake* on
 Windows in special corner cases. Most people will not need this and just
 want to refer to the [Installing_STIR_with_CMake normal build
-instructions](Installing_STIR_with_CMake_normal_build_instructions "wikilink").
+instructions](Installing_STIR_with_CMake_normal_build_instructions).
 
 If you need to let CMake find executables or dlls in a particular
 location, you can either
