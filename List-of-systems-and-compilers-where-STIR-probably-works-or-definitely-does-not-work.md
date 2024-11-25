@@ -3,7 +3,7 @@ This is an anecdotal list where current STIR presumably works or not
 notes](http://stir.sourceforge.net/documentation/history.htm)). Feel
 free to update it.
 
-Current information is for STIR 2.2.
+THIS PAGE IS WILDLY OUT_OF_DATE. Please update!
 
 ## Linux
 
@@ -35,8 +35,3 @@ file `local/config.mk` with the line
 - cygwin with gcc works, aside from a known problem in the
   recon_test_pack for gcc 4.5.3 (the test for OSSPS was too optimistic,
   but the code seems to work alright).
-
-## Other systems
-
-Probably work (earlier versions worked on Solaris and FreeBSD for
-instance), but let us know.
