@@ -1,0 +1,1 @@
+## How to use XCAT/ASIM/STIR to obtain PET images
