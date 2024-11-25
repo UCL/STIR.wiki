@@ -27,7 +27,3 @@ is intended to cover FAQs and user contributed documentation.
 In autumn 2011, we invited contributions for a new logo. You can see the
 submitted entries on the [STIR project logo competition](STIR_project_logo_competition)
 page.
-
-## Content license
-
-All content on this wiki uses the [Creative Commons Attribution-ShareAlike 3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0/) ![](CreativeCommons-BY-SA-Logo.png)

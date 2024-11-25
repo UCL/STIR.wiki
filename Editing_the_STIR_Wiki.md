@@ -7,11 +7,6 @@ process (this is enforced by sourceforge):
   your sourceforge user name saying that you want to edit the wiki. We
   then have to add you to the editor group.
 
-Please note that by editing a page, you agree to use the [Creative
-Commons Attribution-ShareAlike 3.0 Unported
-License](http://creativecommons.org/licenses/by-sa/3.0/)
-![](CreativeCommons-BY-SA-Logo.png "CreativeCommons-BY-SA-Logo.png")
-
 There are help buttons available once you edit a page/section.
 
 Here are some (generic) links on how to use the wiki software itself
