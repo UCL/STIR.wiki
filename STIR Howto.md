@@ -9,7 +9,7 @@ FAQ](STIR_FAQ).
 
 1.  STIR only simulations: see the samples/PET_simulation directory in
     your downloaded files
-2.  [Combining XCAT, ASIM and STIR](STIR-ASIM_Howto)
+2.  [Combining XCAT, ASIM and STIR](STIR-ASIM-Howto)
 3.  Running SimSET and STIR: see the SimSET directory in your downloaded
     files
 
