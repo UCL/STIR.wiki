@@ -15,7 +15,7 @@ is intended to cover FAQs and user contributed documentation.
   - [List of systems and compilers where STIR probably works or definitely does not work](List_of_systems_and_compilers_where_STIR_probably_works_or_definitely_does_not_work)
 - [Where to find examples](Where_to_find_examples)
 - [STIR FAQ](STIR_FAQ)
-- [STIR Howto](STIR_Howto)
+- [STIR Howto](STIR-Howto)
 - [Python and MATLAB interface to STIR](Python_and_MATLAB_interface_to_STIR)
 - [Projects that use STIR](Projects_that_use_STIR)
 - [Publications that use STIR](Publications_that_use_STIR)
