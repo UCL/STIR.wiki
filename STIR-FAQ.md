@@ -401,11 +401,8 @@ gcc 4.5 in 64 bit mode (and -O3).
 
 There are several ways to check:
 
--   run recon_test_pack with the \--nointbp flag to remove tests that
+-   run `recon_test_pack/run_tests.sh` with the `--nointbp` flag to remove tests that
     use this projector
-
-<!-- -->
-
 -   display the sensitivity image that you're getting. Most likely
     you'll see a hot spot in the middle or some 45 degree lines
 
@@ -542,6 +539,30 @@ See the howto on this wiki
 See also
 
 -   [Han Gyu Kang's presentation on using STIR with GATE SPECT data at the STIR 2018 User's Meeting](http://stir.sourceforge.net/MIC2018UsersMeeting/Kang-STIRUM2018-GATE-SPECT.pdf)
+
+## Why do I get `Killed OSMAPOSL` (or other programs)?
+
+Most likely, you are running out of memory. Check with your system monitor (on
+Linux etc, you can use `htop` or `top`). There are 2 solutions:
+- buy more memory! (recommended)
+- if you are using a projector that uses a matrix (such as the default ray-tracing
+matrix), the default setting is to "cache" some rows of the matrix in memory. This
+can become too large though. Currently, the only solution is to switch caching off.
+When using a .par file, add the line
+   ```
+   disable caching := 1
+   ```
+   in the settings for the projector.
+
+## Why do I get `bad alloc` exception thrown?
+
+See previous entry.
+
+## Why does my whole system slow down dramatically when running STIR programs?
+
+When you need more memory than is "physically" available, your system is likely swapping
+memory on/off disk. That's great to be able to continue, but is also very slow. See also
+the entries above.
 
 ## What are good settings for the reconstruction programs?
 
