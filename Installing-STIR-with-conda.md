@@ -1,7 +1,6 @@
 # Installing STIR with conda
 
-User's of conda (Anaconda, miniconda etc) can install STIR without
-compilation:
+Users of conda (Anaconda, miniconda etc) can install STIR without compilation:
 
     conda config --add channels conda-forge
     conda config --set channel_priority strict conda install stir
